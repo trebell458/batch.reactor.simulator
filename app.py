@@ -7,7 +7,7 @@ import streamlit as st
 # Streamlit interface
 st.title("Interactive Nonisothermal Batch Reactor Simulator")
 st.markdown("""
-This app simulates a liquid-phase exothermic reaction $A //rightarrow B$ inside a jacketed batch reactor.
+This app simulates a liquid-phase exothermic reaction A to B inside a jacketed batch reactor.
 Adjust the design parameters in the sidebar to see how transport limitations impact thermal safety!
 """)
 
